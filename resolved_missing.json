@@ -1,0 +1,346 @@
+{
+  "Türk Kızılayı Caddesi (Kızılay-Çankaya)": {
+    "segs": null,
+    "lat": 39.9456705,
+    "lon": 32.6743431,
+    "venue": "Kızılay-Çankaya",
+    "street": "Türk Kızılayı Caddesi",
+    "osm_names": [
+      "Türk Kızılayı Etimesgut Yerleşkesi"
+    ]
+  },
+  "350. Sokak (Alegria Business Otel)": {
+    "segs": null,
+    "lat": 39.8881882,
+    "lon": 32.889141,
+    "venue": "Alegria Business Otel",
+    "street": "350. Sokak",
+    "osm_names": [
+      "350. Sokak"
+    ]
+  },
+  "286. Sokak (Alegria Business Otel)": {
+    "segs": null,
+    "lat": 39.9652766,
+    "lon": 32.9870212,
+    "venue": "Alegria Business Otel",
+    "street": "286. Sokak",
+    "osm_names": [
+      "286. Sokak"
+    ]
+  },
+  "147. Sokak (Hilton Garden Inn)": {
+    "segs": null,
+    "lat": 40.0040643,
+    "lon": 32.796386,
+    "venue": "Hilton Garden Inn",
+    "street": "147. Sokak",
+    "osm_names": [
+      "147. Sokak"
+    ]
+  },
+  "145. Sokak (Hilton Garden Inn)": {
+    "segs": null,
+    "lat": 39.9885599,
+    "lon": 32.8181393,
+    "venue": "Hilton Garden Inn",
+    "street": "145. Sokak",
+    "osm_names": [
+      "145. Sokak"
+    ]
+  },
+  "Adalet Sokak (Mövenpick)": {
+    "segs": null,
+    "lat": 40.0045449,
+    "lon": 32.8790457,
+    "venue": "Mövenpick",
+    "street": "Adalet Sokak",
+    "osm_names": [
+      "Adalet Sokak"
+    ]
+  },
+  "5. Sokak (Mövenpick)": {
+    "segs": null,
+    "lat": 39.9703155,
+    "lon": 32.8178837,
+    "venue": "Mövenpick",
+    "street": "5. Sokak",
+    "osm_names": [
+      "Ankara Yıldırım Beyazıt Üniversitesi Batı Kampüsü"
+    ]
+  },
+  "Nergiz Sokak (Wyndham/Mercure)": {
+    "segs": null,
+    "lat": 39.8949405,
+    "lon": 32.8597754,
+    "venue": "Wyndham/Mercure",
+    "street": "Nergiz Sokak",
+    "osm_names": [
+      "Nergiz Sokak"
+    ]
+  },
+  "3. Sokak (Wyndham/Mercure)": {
+    "segs": null,
+    "lat": 39.9427472,
+    "lon": 32.8548935,
+    "venue": "Wyndham/Mercure",
+    "street": "3. Sokak",
+    "osm_names": [
+      "Türkiye İş Bankası İktisadi Bağımsızlık Müzesi"
+    ]
+  },
+  "1613. Cadde (Bilkent)": {
+    "segs": null,
+    "lat": 39.8555814,
+    "lon": 32.7577326,
+    "venue": "Bilkent",
+    "street": "1613. Cadde",
+    "osm_names": [
+      "1613. Cadde"
+    ]
+  },
+  "Kişinev Caddesi (Divan Ankara)": {
+    "segs": [
+      [
+        [
+          39.8782581,
+          32.8612043
+        ],
+        [
+          39.878265,
+          32.8601781
+        ],
+        [
+          39.8782584,
+          32.859459
+        ],
+        [
+          39.8782352,
+          32.8591255
+        ],
+        [
+          39.8782001,
+          32.8586839
+        ],
+        [
+          39.8781804,
+          32.8585003
+        ],
+        [
+          39.8781105,
+          32.8578124
+        ],
+        [
+          39.8779726,
+          32.8565586
+        ],
+        [
+          39.8779693,
+          32.856529
+        ],
+        [
+          39.8778556,
+          32.8554323
+        ],
+        [
+          39.8778369,
+          32.8553345
+        ],
+        [
+          39.8775342,
+          32.8545856
+        ]
+      ],
+      [
+        [
+          39.8775342,
+          32.8545856
+        ],
+        [
+          39.8775164,
+          32.8543146
+        ],
+        [
+          39.87752,
+          32.8540946
+        ],
+        [
+          39.8775317,
+          32.8539905
+        ],
+        [
+          39.877536,
+          32.8539665
+        ]
+      ],
+      [
+        [
+          39.8773952,
+          32.8539811
+        ],
+        [
+          39.8773953,
+          32.8540553
+        ],
+        [
+          39.8773953,
+          32.8540859
+        ],
+        [
+          39.8774024,
+          32.8541795
+        ],
+        [
+          39.8774351,
+          32.8543065
+        ],
+        [
+          39.8775342,
+          32.8545856
+        ]
+      ]
+    ],
+    "lat": 39.877777047826086,
+    "lon": 32.85606735652174,
+    "venue": "Divan Ankara",
+    "street": "Kişinev Caddesi",
+    "osm_names": [
+      "Kişinev Caddesi"
+    ]
+  },
+  "Jose Marti Caddesi (Divan Ankara)": {
+    "segs": [
+      [
+        [
+          39.8782352,
+          32.8591255
+        ],
+        [
+          39.8773218,
+          32.8591412
+        ]
+      ],
+      [
+        [
+          39.8773218,
+          32.8591412
+        ],
+        [
+          39.8772464,
+          32.8591502
+        ],
+        [
+          39.8771477,
+          32.8591638
+        ],
+        [
+          39.876903,
+          32.8591843
+        ],
+        [
+          39.8764372,
+          32.8591903
+        ],
+        [
+          39.8757199,
+          32.8591885
+        ]
+      ]
+    ],
+    "lat": 39.877041625,
+    "lon": 32.859160625,
+    "venue": "Divan Ankara",
+    "street": "Jose Marti Caddesi",
+    "osm_names": [
+      "Jose Marti Caddesi"
+    ]
+  },
+  "720. Sokak (Divan Ankara)": {
+    "segs": [
+      [
+        [
+          39.8764167,
+          32.8607202
+        ],
+        [
+          39.8764196,
+          32.8605051
+        ],
+        [
+          39.8764304,
+          32.8597001
+        ],
+        [
+          39.8764372,
+          32.8591903
+        ],
+        [
+          39.8764495,
+          32.8582713
+        ],
+        [
+          39.8764557,
+          32.8578103
+        ]
+      ]
+    ],
+    "lat": 39.87643485,
+    "lon": 32.859366216666665,
+    "venue": "Divan Ankara",
+    "street": "720. Sokak",
+    "osm_names": [
+      "720. Sokak"
+    ]
+  },
+  "721. Sokak (Divan Ankara)": {
+    "segs": null,
+    "lat": 39.9067208,
+    "lon": 32.9067757,
+    "venue": "Divan Ankara",
+    "street": "721. Sokak",
+    "osm_names": [
+      "721. Sokak"
+    ]
+  },
+  "Bülten Sokak (Ankara HiltonSA)": null,
+  "Gülözü Sokak (Intercontinental)": {
+    "segs": null,
+    "lat": 39.9333222,
+    "lon": 32.8557575,
+    "venue": "Intercontinental",
+    "street": "Gülözü Sokak",
+    "osm_names": [
+      "Ankara Resim ve Heykel Müzesi"
+    ]
+  },
+  "1443. Sokak (JW Marriott)": {
+    "segs": null,
+    "lat": 39.9928605,
+    "lon": 32.8243524,
+    "venue": "JW Marriott",
+    "street": "1443. Sokak",
+    "osm_names": [
+      "1443. Sokak"
+    ]
+  },
+  "1377. Sokak (Metropolitan)": {
+    "segs": null,
+    "lat": 40.0083421,
+    "lon": 32.8386504,
+    "venue": "Metropolitan",
+    "street": "1377. Sokak",
+    "osm_names": [
+      "1377. Sokak"
+    ]
+  },
+  "2169. Sokak (ATO Congresium)": {
+    "segs": null,
+    "lat": 39.93324,
+    "lon": 32.6467157,
+    "venue": "ATO Congresium",
+    "street": "2169. Sokak",
+    "osm_names": [
+      "2169. Sokak"
+    ]
+  }
+}
